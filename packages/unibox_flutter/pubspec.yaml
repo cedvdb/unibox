@@ -21,7 +21,7 @@ dependencies:
     sdk: flutter
   # The Material library Flutter 3.50 ships as a package: `package:flutter/material.dart`
   # forwards to it and is deprecated, and the forwarder's types are not the package's.
-  material_ui: ^1.11.1
+  material_ui: ^1.12.0
   unibox_core: ^0.1.0
 
 dev_dependencies:
